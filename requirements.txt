@@ -1,0 +1,6 @@
+mcp>=1.29,<2
+pydantic>=2,<3
+numpy>=1.24,<3
+Pillow>=10,<13
+PyVISA>=1.16,<2
+PyVISA-py>=0.8,<1

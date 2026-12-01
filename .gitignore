@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+visa_deps/
+captures/
+scope.local.json
+.env
